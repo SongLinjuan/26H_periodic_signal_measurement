@@ -83,8 +83,4 @@ G474/
 
 Keil MDK5 + ARMCLANG V6.24，`USE_HAL_DRIVER, STM32G474xx`，打开 `G474/MDK-ARM/G474.uvprojx` 直接编译，0 error / 0 warning。
 
-## 说明
 
-- `printf` 已被宏屏蔽，USART1 全部用于串口屏通信，不输出调试日志。
-- 二进制上位机协议（`HOST_BINARY_ENABLE`）默认关闭。
-- 屏幕上显示的 Vpp / Vrms 由谐波重建结果给出，不是采样点的直接统计值；≥300 kHz 的幅值修正系数为实测标定值，与 PGA 挡位相关。
