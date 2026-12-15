@@ -1,0 +1,22 @@
+# Keil MDK 编译产物 / 调试配置
+G474/MDK-ARM/G474/
+G474/MDK-ARM/DebugConfig/
+G474/MDK-ARM/RTE/
+G474/MDK-ARM/*.lst
+G474/MDK-ARM/*.map
+G474/MDK-ARM/*.htm
+G474/MDK-ARM/*.dep
+G474/MDK-ARM/*.uvguix.*
+G474/MDK-ARM/*.bom_backup
+G474/MDK-ARM/*_log.txt
+
+# 编译日志与源码备份
+*.log
+*.bak
+*.bak_*
+*.pre_*.bak
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
