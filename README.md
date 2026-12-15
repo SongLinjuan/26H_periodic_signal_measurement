@@ -1,0 +1,2 @@
+# 26H_periodic_signal_measurement
+2026年电子设计竞赛H题周期信号测量装置
